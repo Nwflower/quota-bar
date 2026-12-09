@@ -1,0 +1,10 @@
+.DS_Store
+.build/
+.debug/
+dist/
+*.app/
+*.bak
+*.swp
+config.json
+.env
+.env.*

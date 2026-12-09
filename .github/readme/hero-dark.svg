@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540" role="img" aria-label="Quota Bar menu bar and dropdown preview">
+  <defs>
+    <linearGradient id="hero-bg-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111626"/>
+      <stop offset="1" stop-color="#1c2340"/>
+    </linearGradient>
+    <radialGradient id="hero-glow1-dark" cx="22%" cy="30%" r="48%">
+      <stop offset="0" stop-color="#22e3b0" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#22e3b0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hero-glow2-dark" cx="80%" cy="72%" r="46%">
+      <stop offset="0" stop-color="#7a70ff" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#7a70ff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="drop-shadow-dark" x="-15%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+    <clipPath id="hero-clip-dark">
+      <rect x="12" y="12" width="1176" height="516" rx="22"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#hero-clip-dark)">
+    <!-- Wallpaper backdrop -->
+    <rect x="12" y="12" width="1176" height="516" fill="url(#hero-bg-dark)"/>
+    <rect x="12" y="12" width="1176" height="516" fill="url(#hero-glow1-dark)"/>
+    <rect x="12" y="12" width="1176" height="516" fill="url(#hero-glow2-dark)"/>
+
+    <!-- Simulated macOS Menu Bar -->
+    <rect x="12" y="12" width="1176" height="58" fill="#1a1e2e" fill-opacity="0.92"/>
+    <line x1="12" y1="70" x2="1188" y2="70" stroke="#2d344e" stroke-width="1.5"/>
+
+    <!-- Left macOS Menu items -->
+    <circle cx="48" cy="41" r="8" fill="#f4f5fa" opacity="0.88"/>
+    <text x="74" y="47" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700" fill="#f4f5fa">Finder</text>
+    <text x="148" y="47" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="500" fill="#9aa3bc">File</text>
+    <text x="198" y="47" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="500" fill="#9aa3bc">Edit</text>
+    <text x="250" y="47" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="500" fill="#9aa3bc">View</text>
+    <text x="308" y="47" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="500" fill="#9aa3bc">Window</text>
+
+    <!-- Highlighted Quota Bar Status Item -->
+    <rect x="656" y="21" width="240" height="40" rx="9" fill="#52b6ff" fill-opacity="0.18" stroke="#52b6ff" stroke-opacity="0.45" stroke-width="1.2"/>
+
+    <!-- Meter 1: ChatGPT -->
+    <circle cx="680" cy="42" r="10" fill="none" stroke="#f4f5fa" stroke-opacity="0.22" stroke-width="2.2"/>
+    <path d="M 680.00 32.00 A 10.00 10.00 0 1 1 675.18 33.24" fill="none" stroke="#22e3b0" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="680" cy="42" r="3.6" fill="#f4f5fa" opacity="0.9"/>
+    <text x="696" y="47" font-family="ui-monospace, 'SF Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#f4f5fa">97%</text>
+
+    <!-- Meter 2: Claude -->
+    <circle cx="754" cy="42" r="10" fill="none" stroke="#f4f5fa" stroke-opacity="0.22" stroke-width="2.2"/>
+    <path d="M 754.00 32.00 A 10.00 10.00 0 1 1 750.32 32.70" fill="none" stroke="#ff8f52" stroke-width="2.2" stroke-linecap="round"/>
+    <circle cx="754" cy="42" r="3.6" fill="#f4f5fa" opacity="0.9"/>
+    <text x="770" y="47" font-family="ui-monospace, 'SF Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#f4f5fa">94%</text>
+
+    <!-- Meter 3: Gemini -->
+    <circle cx="828" cy="42" r="10" fill="none" stroke="#f4f5fa" stroke-opacity="0.22" stroke-width="2.2"/>
+    <path d="M 828.00 32.00 A 10.00 10.00 0 1 1 821.63 34.29" fill="none" stroke="#52b6ff" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M828 37 L829.8 40.2 L833 42 L829.8 43.8 L828 47 L826.2 43.8 L823 42 L826.2 40.2 Z" fill="#f4f5fa"/>
+    <text x="844" y="47" font-family="ui-monospace, 'SF Mono', 'SFMono-Regular', Menlo, Consolas, monospace" font-size="15" font-weight="600" fill="#f4f5fa">87%</text>
+
+    <!-- Right System Icons -->
+    <rect x="922" y="33" width="26" height="15" rx="3.5" fill="none" stroke="#9aa3bc" stroke-width="1.8"/>
+    <rect x="925" y="36" width="18" height="9" rx="1.5" fill="#9aa3bc"/>
+    <rect x="949" y="37" width="2.5" height="7" rx="1" fill="#9aa3bc"/>
+    <path d="M974 44 A12 12 0 0 1 992 44 M978 48 A7 7 0 0 1 988 48" fill="none" stroke="#9aa3bc" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="983" cy="51" r="1.6" fill="#9aa3bc"/>
+    <text x="1014" y="47" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="500" fill="#f4f5fa">Wed Dec 9  17:45</text>
+
+    <!-- Left Callout Card (Annotation) -->
+    <g filter="url(#drop-shadow-dark)">
+      <rect x="64" y="132" width="520" height="332" rx="20" fill="#1b2030" fill-opacity="0.95" stroke="#2f3650" stroke-width="1.5"/>
+    </g>
+    <svg x="92" y="160" width="76" height="76" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="qb-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#262c45"/>
+      <stop offset="1" stop-color="#0f1424"/>
+    </linearGradient>
+    <linearGradient id="qb-sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="0.45" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="qb-r1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#24e6b3"/>
+      <stop offset="1" stop-color="#0dad8f"/>
+    </linearGradient>
+    <linearGradient id="qb-r2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff9e57"/>
+      <stop offset="1" stop-color="#e65c3d"/>
+    </linearGradient>
+    <linearGradient id="qb-r3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#52bdff"/>
+      <stop offset="1" stop-color="#7a70fa"/>
+    </linearGradient>
+    <filter id="qb-shadow" x="-12%" y="-12%" width="124%" height="128%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#qb-shadow)">
+    <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#qb-bg)"/>
+    <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#qb-sheen)"/>
+    <rect x="102.5" y="102.5" width="819" height="819" rx="182.5" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="5"/>
+  </g>
+  <circle cx="512" cy="512" r="286" fill="none" stroke="#24e6b3" stroke-opacity="0.18" stroke-width="52"/>
+  <circle cx="512" cy="512" r="210" fill="none" stroke="#ff9452" stroke-opacity="0.18" stroke-width="52"/>
+  <circle cx="512" cy="512" r="134" fill="none" stroke="#5ca8ff" stroke-opacity="0.18" stroke-width="52"/>
+  <path d="M 512.00 226.00 A 286.00 286.00 0 1 1 253.22 390.23" fill="none" stroke="url(#qb-r1)" stroke-width="52" stroke-linecap="round"/>
+  <path d="M 512.00 302.00 A 210.00 210.00 0 1 1 321.99 601.41" fill="none" stroke="url(#qb-r2)" stroke-width="52" stroke-linecap="round"/>
+  <path d="M 512.00 378.00 A 134.00 134.00 0 1 1 462.67 636.59" fill="none" stroke="url(#qb-r3)" stroke-width="52" stroke-linecap="round"/>
+  <path d="M512 452 Q528 496 572 512 Q528 528 512 572 Q496 528 452 512 Q496 496 512 452 Z" fill="#f7faff"/>
+</svg>
+    <text x="184" y="194" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="26" font-weight="700" fill="#f4f5fa">At-a-glance AI Quotas</text>
+    <text x="184" y="222" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15" fill="#9aa3bc">Native Swift 6 · AppKit · Universal Binary</text>
+
+    <!-- 3 visual legend rows -->
+    <rect x="94" y="256" width="460" height="52" rx="12" fill="#252b42"/>
+    <circle cx="122" cy="282" r="8" fill="#22e3b0"/>
+    <text x="144" y="279" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="600" fill="#f4f5fa">Ring = 5-hour remaining quota</text>
+    <text x="144" y="298" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" fill="#9aa3bc">Circular progress updates around each provider glyph</text>
+
+    <rect x="94" y="320" width="460" height="52" rx="12" fill="#252b42"/>
+    <circle cx="122" cy="346" r="8" fill="#ff8f52"/>
+    <text x="144" y="343" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="600" fill="#f4f5fa">Number = 7-day weighted remaining</text>
+    <text x="144" y="362" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" fill="#9aa3bc">Monospaced digits prevent menu bar jitter</text>
+
+    <rect x="94" y="384" width="460" height="52" rx="12" fill="#252b42"/>
+    <circle cx="122" cy="410" r="8" fill="#52b6ff"/>
+    <text x="144" y="407" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="600" fill="#f4f5fa">Click = Per-account reset countdown</text>
+    <text x="144" y="426" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" fill="#9aa3bc">Supports optional email masking &amp; Thaw / macOS 27</text>
+
+    <!-- Opened Dropdown Menu (Right) -->
+    <g filter="url(#drop-shadow-dark)">
+      <rect x="656" y="76" width="468" height="422" rx="14" fill="#1e2233" stroke="#363e5c" stroke-width="1.5"/>
+    </g>
+
+    <!-- Section 1: ChatGPT -->
+    <text x="680" y="109" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="700" fill="#f4f5fa">ChatGPT · Pro · a***@example.com</text>
+    <text x="680" y="133" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" fill="#9aa3bc">5-hour quota  92%  ·  resets in 2h 18m</text>
+    <text x="680" y="155" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" fill="#9aa3bc">7-day quota   97%  ·  resets in 4d 11h</text>
+    <line x1="674" y1="173" x2="1106" y2="173" stroke="#2f3650" stroke-width="1"/>
+
+    <!-- Section 2: Claude -->
+    <text x="680" y="199" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="700" fill="#f4f5fa">Claude · Max · a***@example.com</text>
+    <text x="680" y="223" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" fill="#9aa3bc">5-hour quota  94%  ·  resets in 3h 40m</text>
+    <text x="680" y="245" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" fill="#9aa3bc">7-day quota   94%  ·  resets in 2d 6h</text>
+    <text x="680" y="267" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="12.5" fill="#6e7794">Cage · observed at 17:44</text>
+    <line x1="674" y1="283" x2="1106" y2="283" stroke="#2f3650" stroke-width="1"/>
+
+    <!-- Section 3: Antigravity -->
+    <text x="680" y="309" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="700" fill="#f4f5fa">Antigravity · Gemini</text>
+    <text x="680" y="333" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" fill="#9aa3bc">5-hour quota  89%  ·  7-day quota  87%</text>
+    <text x="680" y="361" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="700" fill="#f4f5fa">Antigravity · Claude &amp; GPT</text>
+    <text x="680" y="385" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" fill="#9aa3bc">5-hour quota  100%  ·  7-day quota  34%</text>
+    <line x1="674" y1="403" x2="1106" y2="403" stroke="#2f3650" stroke-width="1"/>
+
+    <!-- Actions -->
+    <text x="680" y="428" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" fill="#f4f5fa">Refresh Now</text>
+    <text x="1096" y="428" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" fill="#6e7794" text-anchor="end">⌘R</text>
+    <text x="680" y="454" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" fill="#f4f5fa">✓ Launch at Login</text>
+    <text x="680" y="480" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14" font-weight="500" fill="#f4f5fa">Quit Quota Bar</text>
+    <text x="1096" y="480" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="13" fill="#6e7794" text-anchor="end">⌘Q</text>
+  </g>
+  <rect x="12" y="12" width="1176" height="516" rx="22" fill="none" stroke="#2f3650" stroke-width="1.5"/>
+</svg>

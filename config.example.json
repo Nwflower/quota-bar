@@ -1,0 +1,28 @@
+{
+  "providers": {
+    "codex": {
+      "enabled": true,
+      "executable": "/Applications/magpie.app/Contents/MacOS/magpie",
+      "refreshInterval": 60,
+      "env": {}
+    },
+    "claude": {
+      "enabled": true,
+      "executable": "/Applications/Cage.app/Contents/Resources/cage",
+      "refreshInterval": 60,
+      "env": {}
+    },
+    "antigravity": {
+      "enabled": true,
+      "executable": "~/.local/bin/agy",
+      "refreshInterval": 300,
+      "env": {}
+    }
+  },
+  "privacy": {
+    "maskAccountEmails": false
+  },
+  "statusBar": {
+    "hiddenGroups": ["Claude & GPT"]
+  }
+}

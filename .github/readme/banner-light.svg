@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 180" width="680" height="180" role="img" aria-label="Quota Bar">
+  <defs>
+    <linearGradient id="wm-light" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0da67e"/>
+      <stop offset="0.52" stop-color="#2486e8"/>
+      <stop offset="1" stop-color="#5b52e6"/>
+    </linearGradient>
+  </defs>
+  <svg x="10" y="6" width="168" height="168" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="qb-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#262c45"/>
+      <stop offset="1" stop-color="#0f1424"/>
+    </linearGradient>
+    <linearGradient id="qb-sheen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.16"/>
+      <stop offset="0.45" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="qb-r1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#24e6b3"/>
+      <stop offset="1" stop-color="#0dad8f"/>
+    </linearGradient>
+    <linearGradient id="qb-r2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff9e57"/>
+      <stop offset="1" stop-color="#e65c3d"/>
+    </linearGradient>
+    <linearGradient id="qb-r3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#52bdff"/>
+      <stop offset="1" stop-color="#7a70fa"/>
+    </linearGradient>
+    <filter id="qb-shadow" x="-12%" y="-12%" width="124%" height="128%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#000000" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <g filter="url(#qb-shadow)">
+    <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#qb-bg)"/>
+    <rect x="100" y="100" width="824" height="824" rx="185" fill="url(#qb-sheen)"/>
+    <rect x="102.5" y="102.5" width="819" height="819" rx="182.5" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="5"/>
+  </g>
+  <circle cx="512" cy="512" r="286" fill="none" stroke="#24e6b3" stroke-opacity="0.18" stroke-width="52"/>
+  <circle cx="512" cy="512" r="210" fill="none" stroke="#ff9452" stroke-opacity="0.18" stroke-width="52"/>
+  <circle cx="512" cy="512" r="134" fill="none" stroke="#5ca8ff" stroke-opacity="0.18" stroke-width="52"/>
+  <path d="M 512.00 226.00 A 286.00 286.00 0 1 1 253.22 390.23" fill="none" stroke="url(#qb-r1)" stroke-width="52" stroke-linecap="round"/>
+  <path d="M 512.00 302.00 A 210.00 210.00 0 1 1 321.99 601.41" fill="none" stroke="url(#qb-r2)" stroke-width="52" stroke-linecap="round"/>
+  <path d="M 512.00 378.00 A 134.00 134.00 0 1 1 462.67 636.59" fill="none" stroke="url(#qb-r3)" stroke-width="52" stroke-linecap="round"/>
+  <path d="M512 452 Q528 496 572 512 Q528 528 512 572 Q496 528 452 512 Q496 496 512 452 Z" fill="#f7faff"/>
+</svg>
+  <text x="206" y="108" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="82" font-weight="700" letter-spacing="-2" fill="#171c2b">Quota <tspan fill="url(#wm-light)">Bar</tspan></text>
+  <text x="210" y="142" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="19" font-weight="500" letter-spacing="0.3" fill="#5a637c">Native macOS AI Quota Menu Bar</text>
+</svg>

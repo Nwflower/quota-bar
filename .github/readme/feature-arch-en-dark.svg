@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" width="1200" height="350" role="img" aria-label="Quota Bar stores no API keys or cookies — every reading comes from your local CLI tools">
+<defs><linearGradient id="accent-dark" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22e3b0"/><stop offset="1" stop-color="#52b6ff"/></linearGradient></defs>
+<rect x="12" y="12" width="588" height="284" rx="22" fill="#141824"/>
+<rect x="600" y="12" width="588" height="284" rx="22" fill="#162038"/>
+<path d="M600 24V284" stroke="#2f3650" stroke-width="2" stroke-dasharray="6 8"/>
+<text x="40" y="54" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="600" fill="#9aa3bc">Your existing CLI sessions</text>
+<text x="1160" y="54" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="18" font-weight="600" fill="#9aa3bc" text-anchor="end">Quota Bar (read-only)</text>
+<rect x="32" y="94" width="248" height="162" rx="18" fill="#1b2030" stroke="#2f3650" stroke-width="1.5"/>
+<rect x="60" y="94" width="192" height="4" rx="2" fill="#22e3b0"/>
+<text x="156.0" y="152" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#f4f5fa" text-anchor="middle">Local CLIs</text>
+<text x="156.0" y="188" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14.5" fill="#9aa3bc" text-anchor="middle">magpie · cage · agy</text>
+<text x="156.0" y="211" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14.5" fill="#9aa3bc" text-anchor="middle">already signed in locally</text>
+<path d="M290 175H310" stroke="#52b6ff" stroke-width="3" stroke-linecap="round"/>
+<path d="M321 175L310 168L310 182Z" fill="#52b6ff"/>
+<rect x="328" y="94" width="248" height="162" rx="18" fill="#1b2030" stroke="#2f3650" stroke-width="1.5"/>
+<rect x="356" y="94" width="192" height="4" rx="2" fill="#ff8f52"/>
+<text x="452.0" y="152" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#f4f5fa" text-anchor="middle">Timeout Runner</text>
+<text x="452.0" y="188" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14.5" fill="#9aa3bc" text-anchor="middle">Anonymous capture pipe</text>
+<text x="452.0" y="211" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14.5" fill="#9aa3bc" text-anchor="middle">20–30s guard, no shell</text>
+<path d="M586 175H606" stroke="#52b6ff" stroke-width="3" stroke-linecap="round"/>
+<path d="M617 175L606 168L606 182Z" fill="#52b6ff"/>
+<rect x="624" y="94" width="248" height="162" rx="18" fill="url(#accent-dark)"/>
+<text x="748.0" y="152" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#0a101d" text-anchor="middle">Quota Engine</text>
+<text x="748.0" y="188" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14.5" fill="#0f1c2e" text-anchor="middle">Weighted averages &amp;</text>
+<text x="748.0" y="211" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14.5" fill="#0f1c2e" text-anchor="middle">reset countdowns</text>
+<path d="M882 175H902" stroke="#52b6ff" stroke-width="3" stroke-linecap="round"/>
+<path d="M913 175L902 168L902 182Z" fill="#52b6ff"/>
+<rect x="920" y="94" width="248" height="162" rx="18" fill="#1b2030" stroke="#2f3650" stroke-width="1.5"/>
+<rect x="948" y="94" width="192" height="4" rx="2" fill="#7a70ff"/>
+<text x="1044.0" y="152" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="20" font-weight="700" fill="#f4f5fa" text-anchor="middle">Menu Bar UI</text>
+<text x="1044.0" y="188" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14.5" fill="#9aa3bc" text-anchor="middle">5h ring + 7d percent</text>
+<text x="1044.0" y="211" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="14.5" fill="#9aa3bc" text-anchor="middle">Zero stored secrets</text>
+<text x="600" y="330" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="16" fill="#9aa3bc" text-anchor="middle">Quota Bar stores no API keys or cookies — every reading comes from your local CLI tools</text>
+</svg>
